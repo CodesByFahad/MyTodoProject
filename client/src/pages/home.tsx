@@ -28,7 +28,7 @@ export default function Home() {
               <CheckSquare className="text-primary-foreground text-lg" />
             </div>
             <div>
-              <h1 className="text-2xl font-bold text-foreground">Todo List</h1>
+              <h1 className="text-2xl font-bold text-foreground">Todo List made by Fahad</h1>
               <p className="text-muted-foreground text-sm">Organize your tasks efficiently</p>
             </div>
           </div>
