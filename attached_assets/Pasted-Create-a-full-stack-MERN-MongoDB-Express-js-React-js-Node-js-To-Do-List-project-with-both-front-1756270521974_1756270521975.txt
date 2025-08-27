@@ -1,0 +1,60 @@
+Create a full-stack MERN (MongoDB, Express.js, React.js, Node.js) To-Do List project with both frontend and backend folders in the same workspace. The app should support adding, updating, deleting tasks, and marking tasks as complete.
+
+### Project Structure
+- root/
+  - backend/
+    - server.js
+    - package.json
+    - config/db.js (MongoDB connection)
+    - models/Todo.js (Mongoose schema)
+    - routes/todoRoutes.js (API endpoints)
+    - controllers/todoController.js
+  - frontend/
+    - package.json
+    - src/
+      - App.js
+      - index.js
+      - components/
+        - TodoList.js
+        - TodoItem.js
+        - AddTodoForm.js
+      - services/api.js (Axios functions for backend calls)
+
+### Backend Requirements
+1. Use Node.js with Express.js.
+2. Connect to MongoDB using Mongoose (use a local MongoDB URI or placeholder for Atlas).
+3. Define a `Todo` model with fields:
+   - `text` (string, required)
+   - `completed` (boolean, default false)
+   - `createdAt` (date, default now)
+4. REST API endpoints:
+   - `GET /api/todos` → get all todos
+   - `POST /api/todos` → create new todo
+   - `PUT /api/todos/:id` → update todo (edit text or mark as complete)
+   - `DELETE /api/todos/:id` → delete todo
+5. Enable CORS so frontend can connect.
+6. Use dotenv for environment variables.
+
+### Frontend Requirements
+1. React.js app created with Vite or Create React App.
+2. Components:
+   - `AddTodoForm`: Input field + button to add a task.
+   - `TodoList`: Loops through tasks and renders `TodoItem`.
+   - `TodoItem`: Displays a task with:
+     - Checkbox to mark complete/incomplete
+     - Edit button (inline editing text)
+     - Delete button
+3. State management with React hooks (`useState`, `useEffect`).
+4. API integration with Axios (stored in `services/api.js`).
+5. Styling: Simple but clean, using CSS modules or Tailwind (optional).
+6. Display completed tasks with strike-through text.
+
+### Extra
+- Include instructions in README.md on how to run both backend and frontend (concurrently if possible).
+- Provide seed data instructions or sample API test (like using curl/Postman).
+
+### Running the App
+- Backend: `cd backend && npm install && npm start`
+- Frontend: `cd frontend && npm install && npm run dev`
+- Both can run simultaneously; mention `concurrently` setup in README if you add it.
+
